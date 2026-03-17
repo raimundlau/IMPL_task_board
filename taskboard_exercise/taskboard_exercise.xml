@@ -1,0 +1,9 @@
+<library path="taskboard_exercise">
+  <class name="taskboard_exercise/CartesianPoseExampleController"
+         type="taskboard_exercise::CartesianPoseExampleController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>
+      Button detection and movement to buttons according to ROBOTHON-challenge
+    </description>
+  </class>
+</library>

@@ -1,0 +1,19 @@
+# ViSP Calibration results need to be updated
+image_width: 640
+image_height: 480
+
+camera_matrix:
+  # [fx, 0, ppx, 0, fy, ppy, 0, 0, 1]
+  data: [615.0, 0.0, 320.0, 0.0, 615.0, 240.0, 0.0, 0.0, 1.0]
+
+distortion_coefficients:
+  # [k1, k2, p1, p2, k3]
+  data: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+# 4x4 Transformation Matrix from Camera to Robot Base
+extrinsic_matrix: [
+    1.0, 0.0, 0.0, 0.5,
+    0.0, 1.0, 0.0, 0.0,
+    0.0, 0.0, 1.0, 0.2,
+    0.0, 0.0, 0.0, 1.0
+]
